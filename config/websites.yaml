@@ -1,0 +1,20 @@
+websites:
+  - name: Google
+    url: https://www.google.com
+    timeout: 5
+    sla_ms: 500
+
+  - name: GitHub
+    url: https://github.com
+    timeout: 5
+    sla_ms: 700
+
+  - name: Facebook
+    url: https://www.facebook.com/
+    timeout: 5
+    sla_ms: 500
+
+  - name: Instagram
+    url: https://www.instagram.com/
+    timeout: 5
+    sla_ms: 500
